@@ -78,7 +78,7 @@ What breaks first at 100× data or traffic, and how you would redesign it (parti
 
 ## ✍️ Related writing
 
-- [Article title](https://SUBSTACK_HANDLE.substack.com/p/...)
+- [Article title](https://nikhilkumarreddyboyalla.substack.com/p/...)
 
 ## 📁 Repository layout
 
