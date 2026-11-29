@@ -94,4 +94,4 @@ What breaks first at 100× data or traffic, and how you would redesign it (parti
 
 ---
 
-<sub>Built by [Nikhil Boyalla](https://get2nikhilboyalla.github.io) · License: MIT</sub>
+<sub>Built by [Nikhil Kumar Reddy Boyalla](https://get2nikhilboyalla.github.io) · License: MIT</sub>
