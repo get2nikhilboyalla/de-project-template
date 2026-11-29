@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.pem
+*.key
+credentials*.json
+
+# Data & outputs (never commit data)
+data/*
+!data/README.md
+*.parquet
+*.csv
+*.csv.gz
+*.txt.gz
+spark-warehouse/
+metastore_db/
+derby.log
+logs/
+outputs/
+
+# Infra
+.terraform/
+*.tfstate*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
